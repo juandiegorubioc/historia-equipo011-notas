@@ -1,4 +1,4 @@
-# notas por materia 
+# Análisis de notas por materia, sus razones y repercusiones
 
 **Integrantes** Juan Rubio, Valeria Peñafiel
 
